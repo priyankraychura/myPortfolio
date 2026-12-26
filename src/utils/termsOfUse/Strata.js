@@ -16,7 +16,7 @@ export const strata = {
     {
       "id": 3,
       "title": "Who Can Use Strata",
-      "description": "Strata is for people aged 13 and over. If you are under 18, make sure a parent or guardian agrees to these terms."
+      "description": "Strata is for people aged 13 and over."
     },
     {
       "id": 4,
