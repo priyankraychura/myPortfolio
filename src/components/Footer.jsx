@@ -22,7 +22,8 @@ const policies = [
     { label: 'Cloak', to: '/privacy-policy/cloak' },
     { label: 'AirKey', to: '/privacy-policy/airkey' },
     { label: 'Pulse', to: '/privacy-policy/pulse' },
-    { label: 'Chapter', to: '/privacy-policy/chapter' }
+    { label: 'Chapter', to: '/privacy-policy/chapter' },
+    { label: 'Strata', to: '/privacy-policy/strata' }
 ];
 
 const terms = [
