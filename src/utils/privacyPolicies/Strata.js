@@ -13,7 +13,7 @@ export const strata = {
       "title": "Information Collection and Use",
       "description": "Strata works with your files on your phone. We do not collect your files or any personal information.",
       "points": [
-        "You do not need an account to use Strata.",
+        "You do not need an account to use Strata, and it never asks you to sign in.",
         "We do not run any servers for Strata, so we never receive your files, their names or anything else you do in the app.",
         "Strata has no ads, no analytics and no crash reporting."
       ]
@@ -25,7 +25,7 @@ export const strata = {
       "points": [
         "Browsing, opening, moving and deleting files, including viewing photos, videos, music, PDFs and text.",
         "Finding files you may want to remove in the cleaner, and showing the apps installed on your phone in the app list.",
-        "Keeping files you move to the recycle bin on your phone, so you can restore them."
+        "Keeping files you move to the recycle bin in a hidden folder on your phone or SD card, so you can restore them. They stay there until you delete them for good, or for 30 days if auto-delete is on."
       ]
     },
     {
@@ -35,11 +35,11 @@ export const strata = {
       "subSections": [
         {
           "title": "Your Activity and Settings",
-          "content": "Your recent folders, searches, starred items, nicknames and settings, so Strata can show them to you again."
+          "content": "Your recent folders, searches, starred items, tags, nicknames, open tabs and settings, so Strata can show them to you again."
         },
         {
           "title": "The Vault",
-          "content": "Files you add to the Vault are encrypted on your phone and opened with your PIN or fingerprint. Android checks your fingerprint and only tells Strata whether it matched. Strata never sees or stores it."
+          "content": "Files you add to the Vault are encrypted on your phone and opened with your PIN or fingerprint. Your PIN stays on your phone. Android checks your fingerprint and only tells Strata whether it matched. Strata never sees or stores it."
         },
         {
           "title": "Setup Backup Files",
@@ -47,7 +47,7 @@ export const strata = {
         },
         {
           "title": "Android Backup",
-          "content": "If backup is turned on in your phone's settings, Android may include data that Strata keeps in its app storage in your device backup, which is stored with your Google account. Google handles that backup under its own privacy policy. You can turn it off in your phone's settings."
+          "content": "If backup is turned on in your phone's settings, Android may include Strata's settings in your device backup, which is stored with your Google account. This can include your recent and starred folders, search history, open tabs, appearance choices, and tags with the locations of the files you tagged. It never includes the contents of your files, or your Vault files, their names or their keys. Google handles that backup under its own privacy policy."
         }
       ]
     },
@@ -56,9 +56,9 @@ export const strata = {
       "title": "When Files Leave Your Phone",
       "description": "We never receive your files, but they can leave your phone or the app when you choose to send or open them elsewhere:",
       "points": [
-        "Wi-Fi transfer: when you start a transfer, Strata makes files available to devices on the same Wi-Fi network. Do not assume that a transfer is encrypted. Use it only on a network you trust.",
+        "Wi-Fi transfer: when you start a transfer, nearby devices on the same Wi-Fi network or your phone's hotspot can connect to Strata, including by scanning a QR code. Transfers use plain HTTP or FTP and are not encrypted, so use them only on a network you trust.",
         "Sharing and opening in other apps: when you share a file or open it in another app, that app receives the file and handles it under its own privacy policy.",
-        "Saved web pages: a web page file (HTML) can refer to pictures or other content on the internet. If that content loads when you open the file, the websites it comes from may receive standard request information, such as your IP address."
+        "Web links: saved web pages (HTML files) you open in Strata cannot load anything from the internet or run scripts. If you tap a web link in one, Strata asks you first and then opens it in your browser."
       ]
     },
     {
@@ -68,12 +68,12 @@ export const strata = {
       "points": [
         "All files access (storage access on older Android versions): to show and manage the files on your phone.",
         "Photos, videos and audio: to show and play your media.",
-        "Usage access: lets an app read Android's own records about the apps on your phone, such as when they were last used and how much space they take. You turn it on yourself in your phone's settings, and what Strata reads is not sent to us.",
+        "Usage access (optional): to show each app's size and when you last used it in Apps. This information is not sent anywhere.",
         "Request to uninstall apps: so you can start uninstalling an app from Strata. Android asks you to confirm each time.",
-        "Modify system settings: lets an app change phone settings, such as your ringtone. You turn it on yourself in your phone's settings.",
+        "Modify system settings (optional): only to set a song as your ringtone, or to undo that.",
         "Biometrics: to open the Vault with your fingerprint.",
         "Notifications, foreground service and wake lock: let an app show its progress and keep a task running when you leave the app or the screen turns off.",
-        "Internet, network state and Wi-Fi state: for Wi-Fi transfer."
+        "Internet, network state and Wi-Fi state: only for Wi-Fi transfer. Strata accepts connections from nearby devices and does not connect to anything on the internet itself."
       ]
     },
     {
@@ -88,7 +88,8 @@ export const strata = {
       "description": "You are in control of your data:",
       "points": [
         "Uninstalling Strata deletes the Vault and every file in it. Move any files you want to keep out of the Vault first.",
-        "Uninstalling also removes the recent folders, searches, stars, nicknames and settings that Strata keeps on your phone. Your other files, such as your photos and downloads, stay where they are.",
+        "Uninstalling also removes the recent folders, searches, stars, tags, nicknames and settings that Strata keeps on your phone. Your other files, such as your photos and downloads, stay where they are.",
+        "Uninstalling does not delete files in the recycle bin, because they are in your phone's shared storage. Empty the recycle bin first if you want them gone.",
         "Setup backups you exported, and files you shared or transferred, stay wherever you sent them until you delete them there.",
         "You can turn off the access you gave Strata at any time in your phone's settings. The features that need it then stop working.",
         "You can manage or delete your phone's backups from your Google account."
