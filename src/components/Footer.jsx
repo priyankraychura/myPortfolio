@@ -27,7 +27,8 @@ const policies = [
 ];
 
 const terms = [
-    { label: 'Chapter', to: '/terms/chapter' }
+    { label: 'Chapter', to: '/terms/chapter' },
+    { label: 'Strata', to: '/terms/strata' }
 ];
 
 const Footer = () => {
