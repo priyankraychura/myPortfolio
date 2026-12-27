@@ -1,7 +1,7 @@
 export const strata = {
   "appName": "Strata",
   // Hardcoded date. Update this manually only when you change the text below.
-  "lastUpdated": "December 26, 2026",
+  "lastUpdated": "December 27, 2026",
   "sections": [
     {
       "id": 1,
@@ -57,12 +57,26 @@ export const strata = {
       "description": "We never receive your files, but they can leave your phone or the app when you choose to send or open them elsewhere:",
       "points": [
         "Wi-Fi transfer: when you start a transfer, nearby devices on the same Wi-Fi network or your phone's hotspot can connect to Strata, including by scanning a QR code. Transfers use plain HTTP or FTP and are not encrypted, so use them only on a network you trust.",
-        "Sharing and opening in other apps: when you share a file or open it in another app, that app receives the file and handles it under its own privacy policy.",
-        "Web links: saved web pages (HTML files) you open in Strata cannot load anything from the internet or run scripts. If you tap a web link in one, Strata asks you first and then opens it in your browser."
+        "Sharing and opening in other apps: when you share a file or open it in another app, that app receives the file and handles it under its own privacy policy."
       ]
     },
     {
       "id": 6,
+      "title": "Web Links and HTML Files",
+      "description": "",
+      "subSections": [
+        {
+          "title": "Saved Links",
+          "content": "When you save a web link, Strata asks that link's website for the page and its pictures, so it can show you a title, picture and text. This is the only time Strata uses the internet. Strata sends the website nothing else about you or your files, though, as with any website visit, it can see your internet address. What Strata gets is kept on your phone, in the link's file. You can turn this off in Settings > Your data > Get pages for saved links."
+        },
+        {
+          "title": "HTML Files",
+          "content": "Scripts inside an HTML file stay off unless you tap Run scripts, which Strata asks each time you open the page. Even then, Strata blocks the page from the internet. If you tap a web link in one, Strata asks you first and then opens it in your browser."
+        }
+      ]
+    },
+    {
+      "id": 7,
       "title": "Permissions",
       "description": "Strata uses these Android permissions. It does not ask for your contacts, location, camera or microphone.",
       "points": [
@@ -73,17 +87,17 @@ export const strata = {
         "Modify system settings (optional): only to set a song as your ringtone, or to undo that.",
         "Biometrics: to open the Vault with your fingerprint.",
         "Notifications, foreground service and wake lock: let an app show its progress and keep a task running when you leave the app or the screen turns off.",
-        "Internet, network state and Wi-Fi state: only for Wi-Fi transfer. Strata accepts connections from nearby devices and does not connect to anything on the internet itself."
+        "Internet, network state and Wi-Fi state: for Wi-Fi transfer, where Strata accepts connections from nearby devices, and to get the pages and pictures for links you save. Strata does not use the internet for anything else."
       ]
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "Third-Party Services",
       "description": "Strata does not include any third-party advertising, analytics or crash-reporting services, and we do not sell or share your data.",
       "closingDescription": "If you install Strata from an app store (such as the Google Play Store), the store may collect usage data (such as installs and crashes) under its own privacy policy."
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "Deleting Your Data",
       "description": "You are in control of your data:",
       "points": [
@@ -96,12 +110,12 @@ export const strata = {
       ]
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "Children’s Privacy",
       "description": "Strata is a general utility for people aged 13 and over and is not directed at children. We do not knowingly collect personal information from anyone, including children under 13."
     },
     {
-      "id": 10,
+      "id": 11,
       "title": "Changes to This Privacy Policy",
       "description": "We may update this Privacy Policy from time to time. We will post any changes on this page and update the \"Last Updated\" date."
     }
